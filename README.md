@@ -18,4 +18,4 @@
 
 ## 🚀Live Demo
 
-Visit the live application: **[https://jojain.github.io/build123d-sandbox/](https://jojain.github.io/build123d-sandbox/)**
+Visit the live application: [here](https://build123d.github.io/build123d-sandbox/)
